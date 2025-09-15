@@ -1,0 +1,14 @@
+# Core networking libraries
+scapy>=2.4.5
+psutil>=5.8.0
+
+# GUI framework
+tkinter
+
+# Email functionality
+smtplib
+
+# Additional utilities
+datetime
+logging
+threading
